@@ -1,0 +1,21 @@
+
+tung: 0
+tung: 1400
+tung: 0
+tung: 600
+tung: 800
+ha mi: -4950
+ha mi: 800
+ha mi: 2200
+NM,.: 0
+NM,.: 0
+NM,.: 0
+NM,.: 0
+ad: -4000
+ad: 200
+ad: 400
+hieu: 400
+hieu: 200
+hieu: 0
+hieu: 2000
+hieu: 1800
